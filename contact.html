@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="utf-8">
+        <title> Le blog </title>
+        <link rel="stylesheet" href="/css/normalize.css">
+        <link rel="stylesheet" href="/css/nb.css">
+        <script src="/js/jquery-3.4.1.min.js"></script>
+        <script src="/js/menu.js"></script>
+    </head>
+    <body>
+         <header id="mainHeader">
+            <img src="/nb_logo.svg" alt="logo" id="logoImg">
+            <h1> la terre &amp; nous </h1>
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="index.html">accueil</a></li>
+                    <li><a href="about.html">À propos</a></li>
+                    <li><a href="galleries.html">galleries</a></li>
+                    <li><a href="contact.html">contact</a></li>
+                    <li><a href="/premier_site/principale.html">blog</a></li>
+                </ul>
+            </nav>
+             <button id="menuToggle"><img src="/hamburger.svg" alt="ouvrir / fermer le menu"></button> 
+         </header>  <!--la fin du mainHeader-->
+         <section id="pageContent" class="oneCol contact">
+            <main> 
+                <h1> contactez-nous</h1>
+                <p> merci de bien vouloir remplir ce formulaire pour nous contacter. Tous les champs de ce formulaire sont requis.</p>
+                <form id="frmContact" action="merci.html">
+                    <div>
+                        <div>
+                            <label for="fName">prénom</label> <input type="text" name="fName" id="fName" required>
+                        </div>
+                        <div> 
+                            <label for="lName"> nom de famille </label> <input type="text" name="lName" id="lName" required>
+                        </div>
+                        <div> 
+                        <label for="email"> votre email </label> <input type="email" name="email" id="email" required>
+                        </div>
+                    </div>
+                    <div>
+                        <div>
+                            <label for="message"> votre message </label>
+                            <textarea name="message" id="message"  required></textarea>
+                        </div>
+                    </div>
+                    <button type="submit">Envoyer</button>
+                </form>
+            </main> <!-- la fin de ma section-->
+        </section>
+         <footer  id="mainFooter">
+            <p>&copy; copyright brad pieter - 2022</p>
+         </footer>  <!-- la fin du mainFooter-->
+    </body>
+</html>
